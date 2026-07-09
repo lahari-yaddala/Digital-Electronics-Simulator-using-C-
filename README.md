@@ -1,4 +1,3 @@
-
 # 💻 Digital Electronics Simulator using C++
 
 ## 📖 Overview
